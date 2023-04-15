@@ -3,7 +3,7 @@ import numpy as np
 import os
 
 from sklearn.metrics import accuracy_score
-
+    
 
 def train(model_credentials, dataloader, args):
     model, criterion, optimizer, scheduler = model_credentials

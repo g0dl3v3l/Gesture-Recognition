@@ -26,7 +26,7 @@ def predict(model, gesture, max_length, args):
 
         output = args.label_dic[torch.argmax(output, dim=1).item()]
 
-    return output
+    return print(output)
 
 
 if __name__ == "__main__":
@@ -38,7 +38,7 @@ if __name__ == "__main__":
                         choices=["True", "False"])
     parser.add_argument("--trained_model_dir",
                         type=str,
-                        default="trained_model")
+                        default="../Gesture-Recognition/trained_model")
     parser.add_argument("--gesture_loc", type=str, required=True)
 
     args = parser.parse_args()
